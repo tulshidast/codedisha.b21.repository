@@ -16,6 +16,7 @@ public class VerifyTripRadiButton extends BaseTest {
 
 		homePage.clickOnFlightsLink();
 
+		// verify radio buttons
 		Assert.assertFalse(flightsFinderPage.isOneWayTripRadioButtonSelected(), "One way trip is not selected");
 		Assert.assertTrue(flightsFinderPage.isRountTripRadioButtonSelected(), "Round tripis not selected");
 
