@@ -9,7 +9,7 @@ import pages.LoginSucessPage;
 
 public class VerifyValidLogin extends BaseTest {
 
-	@Test
+	@Test(priority = 1)
 	public void verifyValidLoginTest() {
 		HomePage homePage = new HomePage();
 		LoginSucessPage loginSucessPage = new LoginSucessPage();
